@@ -108,6 +108,48 @@ ZIP 전체를 압축 해제한 후 `Code-Highlighter.exe`를 실행합니다. Py
 
 지원 편집기와 선택 상태에 따라 강조 아이콘이 활성화됩니다. 도크는 화면 가장자리로 이동할 수 있습니다.
 
+## 도크 인터페이스
+
+### 기본 작업
+
+<p><picture><img src="dock/collapse.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>도크 접기</strong> — 도크를 접어 작은 버튼만 표시합니다.</p>
+
+<p><picture><img src="dock/expand.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>도크 펼치기</strong> — 접힌 도크를 다시 펼칩니다.</p>
+
+<p><picture><img src="dock/status.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>작업 상태</strong> — 현재 문서 및 작업 상태를 표시하며, 클릭하면 작업 보고서를 엽니다.</p>
+
+<p><picture><img src="dock/highlight-cell.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>현재 셀 강조</strong> — 한글·Word 표의 현재 셀에 구문별 색상을 적용합니다.</p>
+
+<p><picture><img src="dock/highlight-selection.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>선택 영역 강조</strong> — 선택한 코드에 구문별 색상을 적용합니다.</p>
+
+<p><picture><img src="dock/undo.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>실행 취소</strong> — 이전 강조 작업을 취소합니다.</p>
+
+<p><picture><img src="dock/redo.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>다시 실행</strong> — 취소한 작업을 다시 적용합니다.</p>
+
+작업 상태 아이콘은 문서의 등록 여부, 편집기 연결 상태 및 작업 결과 등에 따라 달라집니다.
+
+### 사용자 설정
+
+<p><picture><img src="dock/palette.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>언어 및 테마</strong> — 프로그래밍 언어와 색상 테마를 선택합니다.</p>
+
+<p><picture><img src="dock/settings.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>설정</strong> — 색상 테마, 단축키, 인터페이스 및 등록 문서 등을 관리합니다.</p>
+
+<p><picture><img src="dock/more.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>더보기</strong> — 추가 기능을 표시하거나 숨깁니다.</p>
+
+### 추가 기능
+
+더보기 버튼을 눌러 다음 기능을 사용할 수 있습니다.
+
+<p><picture><img src="dock/reset.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>색상 초기화</strong> — 대상 코드에 적용된 색상을 초기화합니다.</p>
+
+<p><picture><img src="dock/diagnostics.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>편집기 연결 진단</strong> — 문서 편집기의 연결 상태를 점검합니다.</p>
+
+<p><picture><img src="dock/documents.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>등록 문서 관리</strong> — 작업을 허용할 문서를 등록하거나 등록을 해제합니다.</p>
+
+<p><picture><img src="dock/report.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>최근 작업 보고서</strong> — 최근 작업 결과 및 오류를 확인합니다.</p>
+
+<p><picture><img src="dock/exit.png" width="32" align="middle" alt=""></picture>&nbsp;<strong>프로그램 종료</strong> — Code Highlighter를 종료합니다.</p>
+
 ## 지원 언어
 
 Python, C, C++, C#, Java, JavaScript, HTML, CSS, Verilog, SystemVerilog, VHDL
