@@ -19,7 +19,7 @@
 
 - 버전: **v1.0.0**
 - 플랫폼: Windows x64
-- 배포 파일: `Code-Highlighter-v1.0.0-Windows-x64.zip`
+- 배포 파일: [`Code-Highlighter-v1.0.0-Windows-x64.zip`](https://github.com/JSeong2024/oneul/releases/download/code-highlighter-v1.0.0/Code-Highlighter-v1.0.0-Windows-x64.zip)
 
 [GitHub Releases](https://github.com/JSeong2024/oneul/releases)에서 배포 파일을 공개합니다.
 
@@ -37,11 +37,36 @@ ZIP 전체를 압축 해제한 후 `Code-Highlighter.exe`를 실행합니다. Py
 
 ## 지원 편집기
 
-| 편집기 | 파일 형식 | 선택 영역 | 현재 셀 |
-|---|---|---|---|
-| 한글 | HWP / HWPX | 지원 | 지원 |
-| Microsoft Word | DOC / DOCX | 지원 | 지원 |
-| Microsoft PowerPoint | PPT / PPTX | 지원 | — |
+<table align="center">
+  <thead>
+    <tr>
+      <th>편집기</th>
+      <th>파일 형식</th>
+      <th>선택 영역</th>
+      <th>현재 셀</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>한글</td>
+      <td align="center">HWP / HWPX</td>
+      <td align="center">지원</td>
+      <td align="center">지원</td>
+    </tr>
+    <tr>
+      <td>Microsoft Word</td>
+      <td align="center">DOC / DOCX</td>
+      <td align="center">지원</td>
+      <td align="center">지원</td>
+    </tr>
+    <tr>
+      <td>Microsoft PowerPoint</td>
+      <td align="center">PPT / PPTX</td>
+      <td align="center">지원</td>
+      <td align="center">—</td>
+    </tr>
+  </tbody>
+</table>
 
 각 편집기의 Windows 데스크톱 버전이 설치되어 있어야 합니다. PowerPoint는 독립된 텍스트 상자 또는 도형 내부의 선택 텍스트를 지원하며, 표 셀과 그룹 도형은 제외합니다.
 
@@ -54,12 +79,32 @@ ZIP 전체를 압축 해제한 후 `Code-Highlighter.exe`를 실행합니다. Py
 
 같은 실행 중 허용된 문서는 다시 확인하지 않습니다. 설정 → 문서 관리에서 등록하거나 등록을 해제할 수 있습니다.
 
-| 기본 단축키 | 기능 |
-|---|---|
-| Ctrl + Alt + H | 선택 영역 강조 |
-| Ctrl + Alt + J | 현재 셀 강조 |
-| Ctrl + Alt + R | 색상 초기화 |
-| Ctrl + Alt + U | 도크 접기·펼치기 |
+<table align="center">
+  <thead>
+    <tr>
+      <th>기본 단축키</th>
+      <th>기능</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd></td>
+      <td>선택 영역 강조</td>
+    </tr>
+    <tr>
+      <td align="center"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd></td>
+      <td>현재 셀 강조</td>
+    </tr>
+    <tr>
+      <td align="center"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd></td>
+      <td>색상 초기화</td>
+    </tr>
+    <tr>
+      <td align="center"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd></td>
+      <td>도크 접기·펼치기</td>
+    </tr>
+  </tbody>
+</table>
 
 지원 편집기와 선택 상태에 따라 강조 아이콘이 활성화됩니다. 도크는 화면 가장자리로 이동할 수 있습니다.
 
@@ -71,16 +116,48 @@ Python, C, C++, C#, Java, JavaScript, HTML, CSS, Verilog, SystemVerilog, VHDL
 
 ## 색상 테마
 
-| 구분 | 기본 색상 |
-|---|---|
-| 키워드 | `#B44578` |
-| 함수 및 메서드 | `#7040B0` |
-| 숫자 및 연산자 | `#315D91` |
-| 문자열 | `#0A3069` |
-| 클래스 | `#953800` |
-| 특수 값 | `#315D91` |
-| 변수 및 구분 기호 | `#000000` |
-| 주석 | `#57606A` |
+<table align="center">
+  <thead>
+    <tr>
+      <th>구분</th>
+      <th>기본 색상</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>키워드</td>
+      <td align="center"><code>#B44578</code></td>
+    </tr>
+    <tr>
+      <td>함수 및 메서드</td>
+      <td align="center"><code>#7040B0</code></td>
+    </tr>
+    <tr>
+      <td>숫자 및 연산자</td>
+      <td align="center"><code>#315D91</code></td>
+    </tr>
+    <tr>
+      <td>문자열</td>
+      <td align="center"><code>#0A3069</code></td>
+    </tr>
+    <tr>
+      <td>클래스</td>
+      <td align="center"><code>#953800</code></td>
+    </tr>
+    <tr>
+      <td>특수 값</td>
+      <td align="center"><code>#315D91</code></td>
+    </tr>
+    <tr>
+      <td>변수 및 구분 기호</td>
+      <td align="center"><code>#000000</code></td>
+    </tr>
+    <tr>
+      <td>주석</td>
+      <td align="center"><code>#57606A</code></td>
+    </tr>
+  </tbody>
+</table>
 
 색상 테마를 사용자 지정하거나 가져오기·내보내기할 수 있습니다.
 
