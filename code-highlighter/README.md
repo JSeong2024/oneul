@@ -120,46 +120,55 @@ Python, C, C++, C#, Java, JavaScript, HTML, CSS, Verilog, SystemVerilog, VHDL
   <thead>
     <tr>
       <th>구분</th>
-      <th>기본 색상</th>
+      <th>색상</th>
+      <th>HEX</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>키워드</td>
+      <td align="center"><picture><img src="colors/B44578.svg" width="64" alt="#B44578"></picture></td>
       <td align="center"><code>#B44578</code></td>
     </tr>
     <tr>
       <td>함수 및 메서드</td>
+      <td align="center"><picture><img src="colors/7040B0.svg" width="64" alt="#7040B0"></picture></td>
       <td align="center"><code>#7040B0</code></td>
     </tr>
     <tr>
       <td>숫자 및 연산자</td>
+      <td align="center"><picture><img src="colors/315D91.svg" width="64" alt="#315D91"></picture></td>
       <td align="center"><code>#315D91</code></td>
     </tr>
     <tr>
       <td>문자열</td>
+      <td align="center"><picture><img src="colors/0A3069.svg" width="64" alt="#0A3069"></picture></td>
       <td align="center"><code>#0A3069</code></td>
     </tr>
     <tr>
       <td>클래스</td>
+      <td align="center"><picture><img src="colors/953800.svg" width="64" alt="#953800"></picture></td>
       <td align="center"><code>#953800</code></td>
     </tr>
     <tr>
       <td>특수 값</td>
+      <td align="center"><picture><img src="colors/315D91.svg" width="64" alt="#315D91"></picture></td>
       <td align="center"><code>#315D91</code></td>
     </tr>
     <tr>
       <td>변수 및 구분 기호</td>
+      <td align="center"><picture><img src="colors/000000.svg" width="64" alt="#000000"></picture></td>
       <td align="center"><code>#000000</code></td>
     </tr>
     <tr>
       <td>주석</td>
+      <td align="center"><picture><img src="colors/57606A.svg" width="64" alt="#57606A"></picture></td>
       <td align="center"><code>#57606A</code></td>
     </tr>
   </tbody>
 </table>
 
-색상 테마를 사용자 지정하거나 가져오기·내보내기할 수 있습니다.
+색상 테마를 사용자 지정하거나 가져오기 및 내보내기할 수 있습니다.
 
 ## 문서 보호
 
