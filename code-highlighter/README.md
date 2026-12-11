@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="app.png" width="120" alt="Code Highlighter">
+  <picture>
+    <img src="app.png" width="120" alt="Code Highlighter">
+  </picture>
 </p>
 
 <h1 align="center">Code Highlighter</h1>
 <p align="center">문서용 코드 하이라이터 · v1.0.0</p>
 
 <p align="center">
-  <img src="hwp.png" width="50" alt="한글"> &nbsp;
-  <img src="word.png" width="50" alt="Word"> &nbsp;
-  <img src="powerpoint.png" width="50" alt="PowerPoint">
+  <picture><img src="hwp.png" width="50" alt="한글"></picture> &nbsp;
+  <picture><img src="word.png" width="50" alt="Word"></picture> &nbsp;
+  <picture><img src="powerpoint.png" width="50" alt="PowerPoint"></picture>
 </p>
 
 한글, Word, PowerPoint에서 코드의 구문에 따라 글자색을 적용하는 Windows용 도구입니다. 문서에 입력된 코드를 선택하면 내용을 바꾸지 않고 구문별 색상을 적용할 수 있습니다.
