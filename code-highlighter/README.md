@@ -72,12 +72,18 @@ ZIP 전체를 압축 해제한 후 `Code-Highlighter.exe`를 실행합니다. Py
 
 ## 사용 방법
 
+<p align="center">
+  <picture>
+    <img width="80%" alt="image" src="https://github.com/user-attachments/assets/cdd13079-b940-473e-a093-fa3beb8f4018" />
+  </picture>
+</p>
+
 1. Code Highlighter를 실행하고 저장된 문서를 엽니다.
-2. 코드를 선택하거나 한글·Word의 표 셀 내부에 커서를 둡니다.
+2. 강조할 코드 영역을 직접 드래그하여 선택하거나, 해당 코드가 들어 있는 한글·Word 표의 셀 안에 커서를 두세요.
 3. 도크에서 강조 버튼을 누르거나 단축키를 사용합니다.
 4. 처음 사용하는 문서는 **허용 및 강조**를 선택합니다.
 
-같은 실행 중 허용된 문서는 다시 확인하지 않습니다. 설정 → 문서 관리에서 등록하거나 등록을 해제할 수 있습니다.
+프로그램이 실행되는 동안에는 한 번 허용한 문서를 다시 확인하지 않습니다. 문서 등록 및 해제는 [설정 → 문서 관리] 에서 변경할 수 있습니다.
 
 <table align="center">
   <thead>
